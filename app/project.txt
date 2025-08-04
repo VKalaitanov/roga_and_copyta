@@ -1,0 +1,17 @@
+roga_and_copyta/
+    ├── app/
+    │    ├── main.py
+    │    ├── database.py
+    │    ├── models.py
+    │    ├── schemas.py
+    │    ├── crud.py
+    │    ├── deps.py
+    │    ├── routers/
+    │    │   ├── organizations.py
+    │    │   ├── buildings.py
+    │    │   └── activities.py
+    │    └── migrations/
+    ├── seed.py
+    ├── requirements.txt
+    ├── docker-compose.yml
+    └── Dockerfile
